@@ -1,5 +1,3 @@
-"""Flask application factory and API gateway entry point."""
-
 import os
 import hmac
 import secrets
@@ -16,9 +14,7 @@ from backend.extensions import limiter
 from backend.services.analysis import load_model, model_version_compatible
 from backend.storage import close_db, create_database_engine, init_db
 
-
 PROJECT_ROOT = Path(__file__).resolve().parents[1]
-
 
 def create_app(config: dict | None = None) -> Flask:
     frontend_dist = PROJECT_ROOT / "frontend" / "dist"

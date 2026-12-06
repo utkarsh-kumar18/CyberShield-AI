@@ -1,5 +1,3 @@
-"""API gateway routes for scans, user accounts, reports, and administration."""
-
 import hmac
 import json
 import re
